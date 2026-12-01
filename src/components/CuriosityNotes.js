@@ -63,7 +63,7 @@ export default function CuriosityNotes() {
           role="group"
           aria-label="Pick a thread to explore"
         >
-          {threads.map((thread, index) => (
+          {threads.map((thread) => (
             <Link
               className={`thread-note thread-${thread.id}`}
               key={thread.id}
@@ -73,13 +73,8 @@ export default function CuriosityNotes() {
               onMouseEnter={() => setActiveId(thread.id)}
               onFocus={() => setActiveId(thread.id)}
             >
-              <span className="thread-label">
-                0{index + 1} / {thread.label}
-              </span>
+              <span className="thread-label">{thread.label}</span>
               <span className="thread-question">{thread.question}</span>
-              <span className="thread-arrow" aria-hidden="true">
-                ↗
-              </span>
             </Link>
           ))}
         </div>
@@ -94,9 +89,7 @@ export default function CuriosityNotes() {
         aria-atomic="true"
       >
         <p>{active.detail}</p>
-        <Link to={active.path}>
-          {active.project} <span aria-hidden="true">↗</span>
-        </Link>
+        <Link to={active.path}>{active.project}</Link>
       </div>
       <span className="notes-invitation">Follow a note into the project.</span>
     </aside>

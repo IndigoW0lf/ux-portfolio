@@ -1,6 +1,8 @@
 # Kai Indigo Wolf — Software Engineering Portfolio
 
-A React portfolio focused on software engineering, independent product development, and research tooling. Includes 18 project overviews, four featured case studies, searchable category filters, and an interactive publication-rules demo.
+A React portfolio focused on software engineering, independent product development, and research tooling. Includes 19 project overviews, five featured case studies, searchable category filters, a small interactive experiment, and a publication-rules demo.
+
+The design is a field notebook: warm paper, a red margin rule with typed section labels in the margin, Newsreader for reading and Courier Prime for facts. Each project carries a typed _specimen label_ (catalog number, kind, status, tools); that label is the only decorative signature, so keep new sections plain.
 
 ## Develop
 
@@ -22,15 +24,15 @@ The project retains its Create React App build and React Router hash routes for 
 ## Content & components
 
 - `src/data/projects.js`: project catalog, status, technologies, case-study copy, and public links.
-- `src/components/HomePage.js`: positioning, selected work, approach, experience, resume download, and contact.
+- `src/components/HomePage.js`: intro, featured work, the experiment, all projects, and about/contact.
+- `src/components/SpecimenLabel.js`: the typed project label and its catalog number.
 - `src/components/CuriosityNotes.js`: interactive field notes and a generated watercolor luna-moth illustration.
 - `src/components/TinyLab.js`: three prediction rounds using the recorded Agent Behavior Lab results.
-- `src/components/BuildNotes.js`: expandable notes about concrete project decisions.
 - `src/components/PortfolioAnalytics.js`: Vercel Web Analytics with explicit HashRouter page paths; disabled on GitHub Pages and local hosts.
-- `src/components/ProjectPage.js`: data-driven case studies and project navigation.
+- `src/components/ProjectPage.js`: data-driven case studies, including the build notes from `src/data/build-notes.js`.
 - `src/components/WorkCollection.js`: category filtering, text search, and empty states.
-- `src/components/EngineeringDemo.js`: deterministic publication-rule example using explicitly illustrative records.
-- `src/components/ProjectVisual.js`: real screenshot covers when available, with labeled system illustrations for other projects.
+- `src/components/EngineeringDemo.js`: deterministic publication-rule example using explicitly illustrative records, shown on the Lunara Project case study.
+- `src/components/ProjectVisual.js`: real screenshot covers when available; otherwise says there is no public screenshot.
 - `src/components/ProjectGallery.js`: keyboard-accessible screenshot selectors, captions, and full-size image links.
 - `src/assets/projects/`: supplied product captures, with lossless full-size WebP images and smaller card thumbnails.
 - `src/fonts/`: self-hosted Latin fonts and their licenses.

@@ -54,23 +54,9 @@ export default function App() {
       <footer className="site-footer">
         <div className="shell footer-inner">
           <span>© {new Date().getFullYear()} Kai Indigo Wolf</span>
-          <span>Built with React. Always a work in progress.</span>
-          <div>
-            <a
-              href="https://github.com/IndigoW0lf"
-              target="_blank"
-              rel="noreferrer"
-            >
-              GitHub ↗
-            </a>
-            <a
-              href="https://www.linkedin.com/in/indigowolf"
-              target="_blank"
-              rel="noreferrer"
-            >
-              LinkedIn ↗
-            </a>
-          </div>
+          <a href="mailto:kai.indigo.wolf@gmail.com">
+            kai.indigo.wolf@gmail.com
+          </a>
         </div>
       </footer>
     </HashRouter>

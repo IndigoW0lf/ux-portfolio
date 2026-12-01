@@ -233,7 +233,6 @@ export const projects = [
     featured: true,
     visual: "lab",
     galleryType: "research",
-    galleryHeading: "Evidence from the experiment",
     galleryDateLabel: "Confirmatory run · September 16, 2026",
     mediaSource:
       "https://github.com/IndigoW0lf/agent-behavior-lab/blob/main/results/study-001-confirmatory.md",

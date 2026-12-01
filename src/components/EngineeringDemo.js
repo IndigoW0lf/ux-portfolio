@@ -24,10 +24,6 @@ export default function EngineeringDemo() {
   }));
   return (
     <div className="engineering-demo">
-      <div className="demo-header">
-        <span className="eyebrow">Try a small system</span>
-        <span className="demo-label">Illustrative data</span>
-      </div>
       <h3>What gets published?</h3>
       <p>
         A status flag alone is not always enough. Toggle the review rule and
@@ -54,9 +50,7 @@ export default function EngineeringDemo() {
                 {record.stage} · {record.reviewed ? "reviewed" : "unreviewed"}
               </span>
             </div>
-            <span className="record-result">
-              {record.visible ? "↗" : "—"} {record.reason}
-            </span>
+            <span className="record-result">{record.reason}</span>
           </div>
         ))}
       </div>
@@ -65,7 +59,7 @@ export default function EngineeringDemo() {
         records reach the public collection.
       </p>
       <p className="demo-footnote">
-        A simplified rules demo, inspired by my publishing work. These records
+        A simplified version of the publishing rule, with made-up records. They
         do not reflect the live catalog.
       </p>
     </div>

@@ -22,7 +22,7 @@ test("three distinct prediction rounds hide future answers and preserve guesses 
   for (let index = 0; index < 3; index++) {
     expect(screen.getByRole("heading", { name: titles[index] })).toBeVisible();
     expect(
-      screen.getByText(`YOUR PREDICTION / ROUND ${index + 1} OF 3`),
+      screen.getByText(`Your guess · round ${index + 1} of 3`),
     ).toBeVisible();
     expect(document.getElementById("lab-results")).not.toBeInTheDocument();
     expect(

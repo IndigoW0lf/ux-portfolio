@@ -10,12 +10,10 @@ export default function ProjectGallery({ project }) {
       className="project-gallery"
       aria-label={`${project.title} ${isResearch ? "research figures" : "screenshots"}`}
     >
-      <div className="gallery-heading">
-        <p className="eyebrow">
-          {project.galleryHeading || "A look inside the product"}
-        </p>
-        <span>{project.galleryDateLabel || "Captured October 2026"}</span>
-      </div>
+      <p className="gallery-heading">
+        <span className="typed">{isResearch ? "Figures" : "Screenshots"}</span>{" "}
+        · {project.galleryDateLabel || "Captured October 2026"}
+      </p>
       <div
         className="gallery-controls"
         role="group"
@@ -60,7 +58,7 @@ export default function ProjectGallery({ project }) {
             {project.mediaSource ? (
               <p className="gallery-source">
                 <a href={project.mediaSource} target="_blank" rel="noreferrer">
-                  Source: published confirmatory report ↗
+                  Source: published confirmatory report
                 </a>
               </p>
             ) : null}
@@ -71,7 +69,7 @@ export default function ProjectGallery({ project }) {
             target="_blank"
             rel="noreferrer"
           >
-            Open full-size {isResearch ? "figure" : "image"} ↗
+            Open full size
           </a>
         </figcaption>
       </figure>
