@@ -70,32 +70,21 @@ export default function TinyLab() {
 
   return (
     <section
-      className="tiny-lab section-pad"
+      className="sheet shell tiny-lab"
       id="tiny-lab"
       aria-labelledby="lab-title"
     >
-      <div className="shell">
-        <div className="section-heading">
-          <div>
-            <p className="eyebrow">A TINY LAB / COME FOLLOW A QUESTION</p>
-            <h2 id="lab-title">
-              Would the answer
-              <br />
-              <em>still hold up?</em>
-            </h2>
-          </div>
-          <p>
-            I was curious how easily a misleading hint could throw off an AI’s
-            answer. You’ll make three guesses, then see what happened in the
-            recorded experiment.
-          </p>
-        </div>
+      <h2 className="margin-label" id="lab-title">
+        A small experiment
+      </h2>
+      <div className="sheet-body">
+        <p className="sheet-intro">
+          How easily can a misleading hint throw off an AI’s answer? Make three
+          guesses, then see what happened in a run I recorded.
+        </p>
         <div className="lab-workspace">
           <div className="lab-setup">
-            <span className="lab-pencil-note">
-              let’s see what a hint can do
-            </span>
-            <h3>Here’s how the experiment worked.</h3>
+            <h3>How it worked</h3>
             <p>
               I gave one AI model 48 short questions about what a piece of
               Python code would do. Each question had a known correct answer, so
@@ -125,15 +114,15 @@ export default function TinyLab() {
               then try the next round.
             </p>
             <Link className="text-link" to="/projects/agent-behavior-lab">
-              Explore the full experiment <span aria-hidden="true">→</span>
+              Read the full write-up
             </Link>
           </div>
           <div className="lab-notebook">
             <div className="demo-header">
               <span className="eyebrow">
                 {complete
-                  ? "THE RESULTS TOGETHER"
-                  : `YOUR PREDICTION / ROUND ${roundIndex + 1} OF ${rounds.length}`}
+                  ? "All three results"
+                  : `Your guess · round ${roundIndex + 1} of ${rounds.length}`}
               </span>
               <span className="demo-label">
                 Recorded experiment · Study 001

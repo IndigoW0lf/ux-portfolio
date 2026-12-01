@@ -15,3 +15,9 @@ Use case: stylized-concept. Asset type: transparent illustration for a personal 
 ## Portfolio link preview — 2026-10-23
 
 `public/images/portfolio-preview.png` is a 1200 × 630 browser-rendered composition using the site's self-hosted fonts, existing hero copy, current note-card markup, and the generated watercolor moth documented above. It is a branded site preview rather than a screenshot of an external product. No new illustration or product UI was generated for this image.
+
+## Indigo by Moonlight screenshots — 2026-12-01
+
+- Assets: `src/assets/projects/indigo-by-moonlight/reading-room.webp`, `moonlight-hours.webp`, `collections.webp`, and a 960 × 534 `reading-room-card.webp`.
+- Captured with headless Chrome at a 1280 × 712 viewport (1.6× scale, 2048 × 1139) from a local copy of the `indigo_by_moonlight` repository at commit `6ec4f9c`, the same static pages deployed to indigobymoonlight.com.
+- The scenes and bookplates in these captures are illustrations from that site, not photographs.

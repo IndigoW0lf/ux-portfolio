@@ -13,7 +13,7 @@ beforeEach(() => {
 test("shows engineering work and filters the collection by technology and area", () => {
   render(<App />);
   expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent(
-    "Useful software.",
+    "Kai Indigo Wolf",
   );
   const collection = document.getElementById("collection");
   fireEvent.click(
@@ -41,7 +41,13 @@ test("shows engineering work and filters the collection by technology and area",
 });
 
 test("review gate changes the demo output while drafts stay private", () => {
-  render(<App />);
+  render(
+    <MemoryRouter initialEntries={["/projects/lunara-publishing"]}>
+      <Routes>
+        <Route path="/projects/:slug" element={<ProjectPage />} />
+      </Routes>
+    </MemoryRouter>,
+  );
   expect(
     screen.getByText("1 of 3 records reach the public collection."),
   ).toBeInTheDocument();

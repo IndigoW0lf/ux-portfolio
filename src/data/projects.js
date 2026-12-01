@@ -16,6 +16,10 @@ import worldOverview from "../assets/projects/the-world-clearly/reading-overview
 import worldOverviewCard from "../assets/projects/the-world-clearly/reading-overview-card.webp";
 import worldQuickRead from "../assets/projects/the-world-clearly/quick-read.webp";
 import worldArchive from "../assets/projects/the-world-clearly/archive.webp";
+import moonlightHome from "../assets/projects/indigo-by-moonlight/reading-room.webp";
+import moonlightHomeCard from "../assets/projects/indigo-by-moonlight/reading-room-card.webp";
+import moonlightRooms from "../assets/projects/indigo-by-moonlight/moonlight-hours.webp";
+import moonlightCollections from "../assets/projects/indigo-by-moonlight/collections.webp";
 
 const repo = (name) => `https://github.com/IndigoW0lf/${name}`;
 
@@ -229,7 +233,6 @@ export const projects = [
     featured: true,
     visual: "lab",
     galleryType: "research",
-    galleryHeading: "EVIDENCE FROM THE EXPERIMENT",
     galleryDateLabel: "Confirmatory run · September 16, 2026",
     mediaSource:
       "https://github.com/IndigoW0lf/agent-behavior-lab/blob/main/results/study-001-confirmatory.md",
@@ -287,6 +290,80 @@ export const projects = [
       "The pilot, repetition control, confirmatory report, analysis scripts, and deterministic tests are available in the repository. A separate cross-model replication design is ready in code; running it is the next research milestone.",
     limits:
       "Findings are specific to the tested model and task family. Cross-model generalization has not been established.",
+  },
+  {
+    slug: "indigo-by-moonlight",
+    title: "Indigo by Moonlight",
+    eyebrow: "Reading journal & book community",
+    category: "Products",
+    areas: ["Products", "Creative coding"],
+    status: "Live · growing",
+    featured: true,
+    visual: "moonlight",
+    galleryDateLabel: "Captured December 2026",
+    cover: { src: moonlightHomeCard, width: 960, height: 534 },
+    screenshots: [
+      {
+        src: moonlightHome,
+        width: 2048,
+        height: 1139,
+        label: "The Reading Room",
+        alt: "Indigo by Moonlight homepage: an illustrated moonlit library with a window seat and an open book, beside the heading The Reading Room and a button to explore the rooms.",
+        caption:
+          "The homepage opens on an illustrated reading room, with buttons to switch between two scenes. The journal, bookshelf, and shop sit one click away in the main navigation.",
+      },
+      {
+        src: moonlightRooms,
+        width: 2048,
+        height: 1139,
+        label: "Moonlight Hours panoramas",
+        alt: "Moonlight Hours page showing The Library panorama with floating books, arrow buttons, and choices for The Library, The Glasshouse, and The Midnight Café.",
+        caption:
+          "Each virtual reading room is a wide panorama you can drag, turn with the arrow buttons, or move with the arrow keys. A room that fails to load says so and can be selected again.",
+      },
+      {
+        src: moonlightCollections,
+        width: 2048,
+        height: 1139,
+        label: "Curated collections",
+        alt: "Curated collections page with illustrated bookplate cards for shelves such as Beyond the BookTok Hype and Little Worlds You Haven't Found Yet.",
+        caption:
+          "Twelve curated shelves share one bookplate art style. Shopping links on these pages are marked as sponsored in the markup.",
+      },
+    ],
+    summary:
+      "My bookstagram’s home on the web: a reading journal, curated shelves, and illustrated rooms to read in.",
+    stack: ["HTML", "CSS", "JavaScript", "Python"],
+    role: "Creator, illustration direction, design & development",
+    live: "https://indigobymoonlight.com/",
+    problem:
+      "Indigo by Moonlight started on Instagram and TikTok, where posts scroll away. I wanted a place where reviews, favorite passages, and book lists could stay put, and where the site itself feels like the cozy reading corner the account is about.",
+    approach:
+      "A small Python script renders the journal, bookshelf, shop, and about pages from one JSON file of books, shelves, and notes, so the deployed pages are plain HTML and CSS. JavaScript is only used where it adds something: switching hero scenes and turning the Moonlight Hours panoramas.",
+    decisions: [
+      [
+        "Ship pages that work without JavaScript",
+        "Generated pages need no build step or runtime on the server. The hero scene buttons stay hidden until the script runs, so a visitor without JavaScript never sees a control that does nothing.",
+      ],
+      [
+        "Make the rooms usable without a mouse",
+        "Panoramas respond to pointer drag, arrow buttons, and the arrow keys. The room title updates in a live region, and a failed image load shows a message instead of a blank stage.",
+      ],
+      [
+        "Be clear about money and spoilers",
+        "The build script only accepts HTTPS links, labels affiliate links and marks them as sponsored, and puts spoiler notes behind a disclosure the reader opens.",
+      ],
+    ],
+    flow: [
+      "Library JSON",
+      "Python page build",
+      "Static journal & shelves",
+      "Moonlight Hours rooms",
+    ],
+    outcome:
+      "The site is live with the reading room, Moonlight Hours, and twelve curated collections. Journal entries, the full bookshelf, and the keepsake shop are still being filled in as the account grows.",
+    limits:
+      "The shop is not open yet, and the journal has no published entries at the time of these captures. Room and collection artwork is illustration, not photography.",
   },
   {
     slug: "lunara-publishing",
