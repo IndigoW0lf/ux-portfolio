@@ -13,7 +13,7 @@ beforeEach(() => {
 test("shows engineering work and filters the collection by technology and area", () => {
   render(<App />);
   expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent(
-    "Useful software.",
+    "I build tools for learning,",
   );
   const collection = document.getElementById("collection");
   fireEvent.click(

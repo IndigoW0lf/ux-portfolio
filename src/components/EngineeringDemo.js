@@ -25,7 +25,7 @@ export default function EngineeringDemo() {
   return (
     <div className="engineering-demo">
       <div className="demo-header">
-        <span className="eyebrow">TRY A SMALL SYSTEM</span>
+        <span className="eyebrow">Try a small system</span>
         <span className="demo-label">Illustrative data</span>
       </div>
       <h3>What gets published?</h3>

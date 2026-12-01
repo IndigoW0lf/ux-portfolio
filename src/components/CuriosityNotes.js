@@ -42,7 +42,7 @@ export default function CuriosityNotes() {
       aria-label="A few threads from my work"
     >
       <div className="notes-heading">
-        <p className="eyebrow">FROM MY FIELD NOTES</p>
+        <p className="eyebrow">From my field notes</p>
         <h2>I wonder if…</h2>
         <span className="notes-margin" aria-hidden="true">
           ☾

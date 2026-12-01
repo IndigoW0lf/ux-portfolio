@@ -11,11 +11,11 @@ export default function WorkCollection() {
       <div className="shell">
         <div className="section-heading">
           <div>
-            <p className="eyebrow">THE WIDER EXPLORATION</p>
+            <p className="eyebrow">The full collection</p>
             <h2>
-              A curious engineer’s
+              Every project,
               <br />
-              <em>working collection.</em>
+              <em>early builds included.</em>
             </h2>
           </div>
           <p>

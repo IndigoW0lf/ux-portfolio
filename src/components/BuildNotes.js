@@ -11,7 +11,7 @@ export default function BuildNotes() {
     >
       <div className="section-heading">
         <div>
-          <p className="eyebrow">NOTES FROM THE BUILD</p>
+          <p className="eyebrow">Notes from the build</p>
           <h2 id="build-notes-title">
             The bits I keep
             <br />

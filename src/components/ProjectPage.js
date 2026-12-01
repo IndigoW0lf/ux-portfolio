@@ -11,7 +11,7 @@ export default function ProjectPage() {
   if (!project)
     return (
       <section className="shell not-found">
-        <p className="eyebrow">PAGE NOT FOUND</p>
+        <p className="eyebrow">Page not found</p>
         <h1>That project isn’t here.</h1>
         <p>The collection is a good place to start.</p>
         <HashLink className="button primary" to="/#collection">
@@ -74,7 +74,7 @@ export default function ProjectPage() {
               height={project.illustration.height}
             />
             <figcaption>
-              <span className="eyebrow">IMPLEMENTATION SKETCH</span>
+              <span className="eyebrow">Implementation sketch</span>
               <p>{project.illustration.caption}</p>
               <a
                 className="text-link"
@@ -96,7 +96,7 @@ export default function ProjectPage() {
               <p>{project.role || "Independent exploration & development"}</p>
             </div>
             <div>
-              <p className="eyebrow">TOOLS & METHODS</p>
+              <p className="eyebrow">Tools & methods</p>
               <ul className="tech-tags">
                 {project.stack.map((t) => (
                   <li key={t}>{t}</li>
@@ -171,7 +171,7 @@ export default function ProjectPage() {
               </section>
             ) : null}
             <section id="status">
-              <p className="eyebrow">CURRENT STATE</p>
+              <p className="eyebrow">Current state</p>
               <h2>Where it stands.</h2>
               <p>{project.outcome}</p>
               {project.nextStep ? (
@@ -179,8 +179,8 @@ export default function ProjectPage() {
                   <p className="eyebrow">
                     {project.status === "Earlier iteration" ||
                     project.slug === "homeschool-haven"
-                      ? "PROJECT DIRECTION"
-                      : "NEXT STEP"}
+                      ? "Project direction"
+                      : "Next step"}
                   </p>
                   <p>{project.nextStep}</p>
                 </div>
@@ -195,7 +195,7 @@ export default function ProjectPage() {
           </div>
         </div>
         <div className="next-project">
-          <span className="eyebrow">KEEP EXPLORING</span>
+          <span className="eyebrow">Keep exploring</span>
           <Link to={`/projects/${next.slug}`}>
             {next.title} <span aria-hidden="true">→</span>
           </Link>

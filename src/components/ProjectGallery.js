@@ -12,7 +12,7 @@ export default function ProjectGallery({ project }) {
     >
       <div className="gallery-heading">
         <p className="eyebrow">
-          {project.galleryHeading || "A LOOK INSIDE THE PRODUCT"}
+          {project.galleryHeading || "A look inside the product"}
         </p>
         <span>{project.galleryDateLabel || "Captured October 2026"}</span>
       </div>

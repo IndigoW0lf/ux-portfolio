@@ -12,7 +12,7 @@ export default function SiteHeader() {
           </span>
           <span>
             Kai Indigo Wolf
-            <span className="wordmark-role">SOFTWARE ENGINEER</span>
+            <span className="wordmark-role">Software engineer</span>
           </span>
         </Link>
         <nav aria-label="Main navigation">

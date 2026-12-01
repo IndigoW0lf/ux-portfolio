@@ -77,7 +77,7 @@ export default function TinyLab() {
       <div className="shell">
         <div className="section-heading">
           <div>
-            <p className="eyebrow">A TINY LAB / COME FOLLOW A QUESTION</p>
+            <p className="eyebrow">A tiny lab</p>
             <h2 id="lab-title">
               Would the answer
               <br />

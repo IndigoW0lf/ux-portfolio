@@ -137,9 +137,9 @@ section[id] {
   padding-bottom: 112px;
 }
 .eyebrow {
-  font-size: 10px;
-  letter-spacing: 0.15em;
-  font-weight: 650;
+  font-size: 13px;
+  letter-spacing: 0.01em;
+  font-weight: 600;
   line-height: 1.5;
 }
 .sr-only {
@@ -177,12 +177,7 @@ section[id] {
   text-decoration: none;
   border: 1px solid transparent;
   border-radius: 3px;
-  transition:
-    background 0.2s,
-    transform 0.2s;
-}
-.button:hover {
-  transform: translateY(-2px);
+  transition: background 0.2s;
 }
 .primary {
   background: var(--ink);
@@ -228,7 +223,7 @@ section[id] {
     padding-bottom: 72px;
   }
   .eyebrow {
-    font-size: 9px;
+    font-size: 13px;
   }
   section[id] {
     scroll-margin-top: 110px;

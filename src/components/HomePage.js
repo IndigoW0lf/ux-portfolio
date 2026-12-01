@@ -15,19 +15,15 @@ export default function HomePage() {
     <>
       <section className="hero shell" id="home">
         <div className="hero-copy">
-          <p className="eyebrow">
-            <span className="availability-dot" /> SOFTWARE ENGINEER · BUILDER ·
-            CURIOUS HUMAN
-          </p>
           <h1>
-            Useful software.
+            I build tools for learning,
             <br />
-            <em>Thoughtfully built.</em>
+            <em>reading, and publishing.</em>
           </h1>
           <p className="hero-description">
-            I’m Kai. I build web applications and tools that make complicated
-            things a little easier to work with, from family learning and
-            publishing to the data and AI questions I’m curious about.
+            I’m Kai. Outside my day job I build a homeschool platform for my
+            family, a news site for young readers, a reading journal for my book
+            community, and small experiments with data and AI.
           </p>
           <div className="hero-actions">
             <HashLink className="button primary" to="/#work">
@@ -60,7 +56,7 @@ export default function HomePage() {
       </section>
       <div className="stack-strip">
         <div className="shell">
-          <span>TOOLS I WORK WITH</span>
+          <span>Tools I work with</span>
           <p>
             React <i> / </i> TypeScript <i> / </i> Next.js <i> / </i> Python{" "}
             <i> / </i> APIs <i> / </i> Data & AI
@@ -70,16 +66,16 @@ export default function HomePage() {
       <section id="work" className="featured shell section-pad">
         <div className="section-heading">
           <div>
-            <p className="eyebrow">SELECTED WORK / 01—04</p>
+            <p className="eyebrow">Selected work</p>
             <h2>
-              Built around
+              What I’m building
               <br />
-              <em>real questions.</em>
+              <em>right now.</em>
             </h2>
           </div>
           <p>
-            A closer look at the products and experiments that bring together my
-            engineering, design, and psychology interests.
+            Products and experiments I’m actively working on, with the decisions
+            and trade-offs behind each one.
           </p>
         </div>
         <div className="featured-grid">
@@ -133,7 +129,7 @@ export default function HomePage() {
         <div className="shell">
           <div className="section-heading">
             <div>
-              <p className="eyebrow">HOW I THINK ABOUT THE BUILD</p>
+              <p className="eyebrow">How I think about the build</p>
               <h2>
                 The interface is
                 <br />
@@ -149,7 +145,7 @@ export default function HomePage() {
           <div className="approach-grid">
             <div className="principles">
               <article>
-                <span>01 / MODEL THE PROBLEM</span>
+                <span>01 / Model the problem</span>
                 <h3>Give the information a shape.</h3>
                 <p>
                   Typed curriculum records, connected news stories, and shared
@@ -160,7 +156,7 @@ export default function HomePage() {
                 </Link>
               </article>
               <article>
-                <span>02 / DESIGN THE BOUNDARIES</span>
+                <span>02 / Design the boundaries</span>
                 <h3>Make the rules explicit.</h3>
                 <p>
                   Family authorization, AI quotas, and publication checks belong
@@ -170,7 +166,7 @@ export default function HomePage() {
                 <Link to="/projects/lunara-quest">See Lunara Quest →</Link>
               </article>
               <article>
-                <span>03 / CHECK WHAT YOU CLAIM</span>
+                <span>03 / Check what you claim</span>
                 <h3>Evidence before confidence.</h3>
                 <p>
                   Automated checks, controlled comparisons, and honest
@@ -190,7 +186,7 @@ export default function HomePage() {
       <section id="about" className="about-section section-pad">
         <div className="shell about-grid">
           <div>
-            <p className="eyebrow">A LITTLE CONTEXT</p>
+            <p className="eyebrow">A little context</p>
             <h2>
               Engineering,
               <br />
@@ -259,7 +255,7 @@ export default function HomePage() {
       </section>
       <section id="contact" className="contact-section">
         <div className="shell contact-inner">
-          <p className="eyebrow">LET’S MAKE SOMETHING USEFUL</p>
+          <p className="eyebrow">Get in touch</p>
           <h2>
             Have a problem
             <br />
